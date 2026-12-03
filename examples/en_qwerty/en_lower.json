@@ -41,29 +41,7 @@
             "start": [],
             "repeat": []
           },
-          "variations": [
-            {
-              "type": "longpress_variation",
-              "key": {
-                "design": {
-                  "label": {
-                    "text": "—"
-                  }
-                },
-                "press_actions": [
-                  {
-                    "type": "input",
-                    "text": "—"
-                  }
-                ],
-                "longpress_actions": {
-                  "duration": "normal",
-                  "start": [],
-                  "repeat": []
-                }
-              }
-            }
-          ]
+          "variations": []
         }
       },
       {
@@ -4892,29 +4870,7 @@
             "start": [],
             "repeat": []
           },
-          "variations": [
-            {
-              "type": "longpress_variation",
-              "key": {
-                "design": {
-                  "label": {
-                    "text": "—"
-                  }
-                },
-                "press_actions": [
-                  {
-                    "type": "input",
-                    "text": "—"
-                  }
-                ],
-                "longpress_actions": {
-                  "duration": "normal",
-                  "start": [],
-                  "repeat": []
-                }
-              }
-            }
-          ]
+          "variations": []
         }
       },
       {
